@@ -1,6 +1,6 @@
 # Modlist
-## This is how you can view the list of mods and what they're for.
-## Mods in italic do not affect the actual game.
+### This is how you can view the list of mods and what they're for.
+### Mods in italic do not affect the actual game.
 
 * "To the Bat Poles!" - Where you can slide down iron bars, because why not?!
 * Applied Energistics - A huge technology mod, largely including storage.
@@ -21,7 +21,3 @@
 * Controlling - Keybind search.
 * CustomNPCs - You don't really need to know, but 
 
-<details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: Spoiler?
-</details>
