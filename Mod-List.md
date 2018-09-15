@@ -19,5 +19,11 @@
 * Compact Machines - Able to make small block-size rooms to put machines in.
 * ConnectedTexturesMod - Things such as connected glass.
 * Controlling - Keybind search.
-* CustomNPCs - You don't really need to know, but 
-
+* CustomNPCs - You don't really need to know, but this is what we use for shops and quests.
+* Cyclic - Some random things.
+* DecoCraft2 - Decorations!
+* _Default Options_ - Helps us with saving keybinds and other settings when updating the modpack.
+* Ender Storage 1.8.+ - This mod has better ender chests that can be color-coded.
+* _Farseek_ - API.
+* FOV Zoom - Mod that replaces optifine  zoom.
+* GraveStone Mod - Creates gravestones that save your stuff, you can retreive your items by breaking the gravestone.
